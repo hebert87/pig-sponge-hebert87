@@ -33,7 +33,24 @@ public class Sponge {
 
   // Implement your solution here!
   public static String spongeCase(String sentence) {
-    return null;
+    Boolean isUpperCase = false;
+    String newStr = "";
+
+    for(int i = 0, i<sentence.length(), i++){
+      if (sentence.charAt(i) != ' '){
+        if (isUpperCase){
+          isUpperCase =false;
+          newStr += Character.toUpperCase(sentence.charAt(i));
+        }else{
+          isUpperCase =true;
+          newStr += Character.toLowerCase(sentence.charAt(i));
+        }
+        
+
+
+
+      }
+    }
   }
 
 
